@@ -6350,7 +6350,11 @@ body {
         }
 }
 
-/* Let the planetary horizon sit directly in the hero instead of inside a card. */
+/* Blend the planetary horizon into the hero background. */
+.ieeeHeroVisual {
+	width: min(100%, 460px);
+}
+
 .ieeeHeroEngineering {
 	overflow: visible;
 	border: 0;
@@ -6362,7 +6366,8 @@ body {
 }
 
 .ieeeHeroSignal {
-	filter: drop-shadow(0 0 34px rgba(33, 140, 219, 0.16));
+	filter: drop-shadow(0 0 26px rgba(33, 140, 219, 0.14));
+	mask-image: linear-gradient(90deg, transparent 0%, #000 9%, #000 91%, transparent 100%);
 }
 
 .ieeeHeroVisual:hover .ieeeHeroEngineering {

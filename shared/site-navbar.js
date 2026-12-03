@@ -24,7 +24,7 @@
 		["IASxPES", "Industry, Electronics & Energy", "chapters/iasxpes/iasxpes.html", "public/logos/logo_IAS_PES_IES.png"],
 		["RAS", "Robotics & Automation Society", "chapters/ras/ras.html", "chapters/ras/IMG_3431.PNG"],
 		["WIE", "Women in Engineering", "chapters/wie/wie.html", "chapters/wie/logo wie .png"],
-		["SIGHT", "Humanitarian Technology", "chapters/sight/sight.html", "public/logos/logo_SIGHT.png"],
+		["SIGHT", "Humanitarian Technology", "chapters/sight/sight.html", "public/logos/logo_sight.png"],
 		["CS", "Computer Society", "chapters/cs/cs.html", "public/logos/logo_global orange cs.png"]
 	];
 

@@ -166,3 +166,78 @@ footer { display: flex; align-items: end; justify-content: space-between; gap: 3
                 aspect-ratio: 4 / 3;
         }
 }
+
+.awardsLead {
+        max-width: 410px;
+        align-self: end;
+        color: var(--muted);
+        line-height: 1.8;
+}
+
+.awardsGrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+}
+
+.awardCard {
+        overflow: hidden;
+        border: 1px solid rgba(255, 145, 164, 0.24);
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.07);
+        box-shadow: 0 16px 38px rgba(0, 0, 0, 0.18);
+        transition: border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+
+.awardCard:hover {
+        border-color: var(--gold);
+        box-shadow: 0 22px 42px rgba(0, 0, 0, 0.24);
+        transform: translateY(-8px);
+}
+
+.awardCard img {
+        display: block;
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+        filter: saturate(.72);
+        transition: filter .25s ease, transform .5s ease;
+}
+
+.awardCard:hover img {
+        filter: saturate(1);
+        transform: scale(1.04);
+}
+
+.awardCard > div {
+        padding: 18px 20px 22px;
+}
+
+.awardCard span {
+        color: var(--gold);
+        font-size: .62rem;
+        font-weight: 700;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+}
+
+.awardCard h3 {
+        margin-top: 8px;
+        font-size: 1.12rem;
+}
+
+@media (max-width: 900px) {
+        .awardsGrid {
+                grid-template-columns: repeat(2, 1fr);
+        }
+}
+
+@media (max-width: 560px) {
+        .awardsGrid {
+                grid-template-columns: 1fr;
+        }
+
+        .awardsLead {
+                margin-top: 20px;
+        }
+}
