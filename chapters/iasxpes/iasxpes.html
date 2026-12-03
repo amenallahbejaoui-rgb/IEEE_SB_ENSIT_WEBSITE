@@ -8,7 +8,6 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 	<link rel="stylesheet" href="iasxpes.css" />
-	<link rel="stylesheet" href="../../shared/project-cards.css" />
 	<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
 </head>
 <body>
@@ -28,8 +27,6 @@
 				<a href="#pillars">Pillars</a>
 				<a href="#team">Team</a>
 				<a href="#events">Events</a>
-				<a href="#projects">Projects</a>
-				<a href="#awards">Awards</a>
 				<a class="navButton" href="../../joinus/joinus.html">Join IASxPES <span aria-hidden="true">↗</span></a>
 			</nav>
 		</header>
@@ -131,46 +128,6 @@
 			</div>
 		</section>
 
-		<section class="eventsSection projectsSection iasProjects" id="projects">
-			<div class="eventsHeading" data-aos="fade-up">
-				<p class="eyebrow">Engineering in action</p>
-				<h2>Our projects</h2>
-				<p>Des solutions conçues par les membres IASxPES, à la rencontre de la robotique, de l'énergie et de l'innovation durable.</p>
-			</div>
-			<div class="eventsGrid projectsGrid">
-				<article class="eventCard projectCard" data-aos="fade-up" data-aos-delay="0">
-					<img src="event_iasxpes/proj1/1.jpg" alt="Autonomous waste sorting system" loading="lazy" />
-					<div class="eventCardBody">
-						<span>IASxPES project</span>
-						<h3>Autonomous Waste Sorting System</h3>
-						<p class="projectText">A pilot solution for more sustainable waste management, combining robotics, vision-based AI and mechanical automation to identify and sort waste. The project brings mechanical, electrical and computer engineering together to support scalable recycling.</p>
-						<button class="projectToggle" type="button" aria-expanded="false">Read more <b aria-hidden="true">→</b></button>
-						<a class="projectPageLink" href="event_iasxpes/proj1/proj1.html">Project details <b aria-hidden="true">↗</b></a>
-					</div>
-				</article>
-				<article class="eventCard projectCard" data-aos="fade-up" data-aos-delay="100">
-					<img src="event_iasxpes/proj2/1.jpg" alt="EcoFlightX sustainable drone project" loading="lazy" />
-					<div class="eventCardBody">
-						<span>IASxPES project</span>
-						<h3>EcoFlightX</h3>
-						<p class="projectText">A cross-disciplinary drone platform for exploring sustainable aerial robotics. It combines control systems, sensor integration and IoT-based automation as a foundation for smart and green applications.</p>
-						<button class="projectToggle" type="button" aria-expanded="false">Read more <b aria-hidden="true">→</b></button>
-						<a class="projectPageLink" href="event_iasxpes/proj2/proj2.html">Project details <b aria-hidden="true">↗</b></a>
-					</div>
-				</article>
-				<article class="eventCard projectCard" data-aos="fade-up" data-aos-delay="200">
-					<img src="event_iasxpes/proj3/1.jpg" alt="Modular low-cost 3D printer" loading="lazy" />
-					<div class="eventCardBody">
-						<span>IASxPES project</span>
-						<h3>Modular Low-Cost 3D Printer</h3>
-						<p class="projectText">A modular, low-cost 3D printer developed for flexible large-scale fabrication. Its design delivers an 850 &times; 1800 &times; 1000 mm build volume in a compact machine footprint.</p>
-						<button class="projectToggle" type="button" aria-expanded="false">Read more <b aria-hidden="true">→</b></button>
-						<a class="projectPageLink" href="event_iasxpes/proj3/proj3.html">Project details <b aria-hidden="true">↗</b></a>
-					</div>
-				</article>
-			</div>
-		</section>
-
 		<section class="awardsSection" id="awards">
 			<div class="heading" data-aos="fade-up"><p class="eyebrow">Recognition &amp; impact</p><h2>Our awards</h2><p class="sectionIntro">Des distinctions qui célèbrent l'engagement, la créativité et le travail collectif de notre chapitre.</p></div>
 			<div class="awardsGrid">
@@ -189,16 +146,5 @@
 	</main>
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script>AOS.init({ duration: 800, easing: "ease-out-cubic", once: true, offset: 80 });</script>
-<script>
-	document.querySelectorAll(".projectToggle").forEach(function (toggle) {
-		toggle.addEventListener("click", function () {
-			var open = toggle.closest(".projectCard").classList.toggle("is-open");
-			toggle.setAttribute("aria-expanded", open ? "true" : "false");
-			toggle.innerHTML = open
-				? 'Read less <b aria-hidden="true">↑</b>'
-				: 'Read more <b aria-hidden="true">→</b>';
-		});
-	});
-</script>
 </body>
 </html>
