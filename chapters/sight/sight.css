@@ -241,3 +241,44 @@ footer { display: flex; align-items: end; justify-content: space-between; gap: 3
                 margin-top: 20px;
         }
 }
+
+/* Project cards: a two-line teaser that expands on "Read more". */
+.projectCard .projectText {
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+}
+
+.projectCard.is-open .projectText {
+        display: block;
+        overflow: visible;
+}
+
+.projectCard .projectToggle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        margin-top: auto;
+        padding: 28px 0 0;
+        border: 0;
+        background: none;
+        color: var(--gold);
+        font-family: inherit;
+        font-size: .66rem;
+        font-weight: 700;
+        letter-spacing: .12em;
+        text-align: left;
+        text-transform: uppercase;
+        cursor: pointer;
+}
+
+.projectCard .projectToggle:hover,
+.projectCard .projectToggle:focus-visible {
+        color: var(--clay);
+}
+
+.projectCard .projectToggle b {
+        font-size: 1.2rem;
+}
