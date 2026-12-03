@@ -3,10 +3,10 @@
 
 <head>
     <meta charset="utf-8">
-    <title>IEEE ENSIT CS</title>
+    <title>Tomorrowland 2.0 | IEEE ENSIT CS</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
-    <meta content="" name="description">
+    <meta content="Tomorrowland 2.0, a 24-hour IEEE ENSIT Computer Society event exploring emerging technologies through workshops, discussions, and a machine-learning hackathon." name="description">
 
     <!-- Favicon -->
     <link rel="icon" href="../../../../img/logos/cs1.png">
@@ -205,6 +205,60 @@
             margin-top: auto;
         }
     </style>
+    <link rel="stylesheet" href="../extreme/extreme.css">
+    <style>
+        .container-fluid.sticky-top,
+        .container-fluid.footer,
+        .event-card {
+            display: none !important;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .highlight-card {
+            padding: 26px;
+            border: 1px solid var(--line);
+            background: var(--panel);
+        }
+
+        .highlight-card span {
+            color: var(--orange);
+            font: 700 .67rem "Space Grotesk", sans-serif;
+            letter-spacing: .15em;
+            text-transform: uppercase;
+        }
+
+        .highlight-card h3 {
+            margin: 16px 0 12px;
+            font: 600 1.25rem "Space Grotesk", sans-serif;
+        }
+
+        .highlight-card p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        .edition-link {
+            color: var(--soft-orange);
+            text-decoration: none;
+        }
+
+        .edition-link:hover,
+        .edition-link:focus-visible {
+            color: var(--white);
+        }
+
+        @media (max-width: 760px) {
+            .highlights-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -349,6 +403,95 @@
         </div>
     </div>
     <!-- Navbar End -->
+    <header class="site-header">
+        <a class="brand" href="../../../../home/home.html">
+            <img src="../../logo_global orange cs.png" alt="IEEE Computer Society ENSIT">
+            <span>IEEE ENSIT / CS</span>
+        </a>
+        <a class="back-link" href="../../cs.html">Back to CS <span aria-hidden="true">↗</span></a>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">IEEE ENSIT Computer Society / 2025</p>
+                <p class="wave">THE COMPUTING AGE</p>
+                <h1>Tomorrowland <em>2.0</em></h1>
+                <p class="intro">A 24-hour gathering of emerging technology, creative collaboration, and hands-on learning.</p>
+                <a class="scroll-link" href="#highlights">Explore the highlights <span aria-hidden="true">↓</span></a>
+            </div>
+            <figure class="hero-image">
+                <img src="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL2.png" alt="Participants at Tomorrowland 2.0">
+                <figcaption>March 8 / Ideas meet the future</figcaption>
+            </figure>
+        </section>
+
+        <section class="story">
+            <p class="eyebrow">A full day of discovery</p>
+            <div class="story-content">
+                <h2>Explore what comes <em>next.</em></h2>
+                <p>Held under the theme “The Computing Age,” Tomorrowland 2.0 brought together more than 60 participants from different universities. The 24-hour event explored Virtual Reality, Augmented Reality, Quantum Computing, and Artificial Intelligence through interactive sessions, technical workshops, and a hackathon.</p>
+            </div>
+        </section>
+
+        <section class="gallery-section" id="highlights" aria-labelledby="highlights-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Learning, creating, presenting</p>
+                    <h2 id="highlights-title">Event highlights.</h2>
+                </div>
+            </div>
+            <div class="highlights-grid">
+                <article class="highlight-card">
+                    <span>01 / Community</span>
+                    <h3>IEEE success stories</h3>
+                    <p>Molka Weslati moderated a discussion with Jinene Ben Said and Yassine Aniba on IEEE membership, volunteering, and professional growth.</p>
+                </article>
+                <article class="highlight-card">
+                    <span>02 / Emerging tech</span>
+                    <h3>AR/VR and game development</h3>
+                    <p>In collaboration with WIMBEE, participants explored immersive technologies and game-development basics, with an interactive VR headset booth.</p>
+                </article>
+                <article class="highlight-card">
+                    <span>03 / Communication</span>
+                    <h3>Business Model Canvas and public speaking</h3>
+                    <p>Participants practiced structuring project ideas and presenting them clearly in preparation for the hackathon jury.</p>
+                </article>
+                <article class="highlight-card">
+                    <span>04 / Hackathon</span>
+                    <h3>Machine learning challenge</h3>
+                    <p>Eleven teams built real-time hand-gesture detection and classification systems using convolutional neural networks. A jury selected the top three teams.</p>
+                </article>
+            </div>
+            <p class="intro">This page covers Tomorrowland 2.0. See the <a class="edition-link" href="../2026/tomorrowland30.html">2026 Tomorrowland 3.0 edition <span aria-hidden="true">↗</span></a>.</p>
+        </section>
+
+        <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Captured in the moment</p>
+                    <h2 id="gallery-title">Event gallery.</h2>
+                </div>
+            </div>
+            <div class="gallery">
+                <button class="gallery-item gallery-item--wide" type="button" data-image="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL2.png" aria-label="Open Tomorrowland 2.0 photo 1"><img src="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL2.png" alt="Tomorrowland 2.0 participants during a session"></button>
+                <button class="gallery-item" type="button" data-image="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL3.png" aria-label="Open Tomorrowland 2.0 photo 2"><img src="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL3.png" alt="Tomorrowland 2.0 event moment"></button>
+                <button class="gallery-item gallery-item--tall" type="button" data-image="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL4.png" aria-label="Open Tomorrowland 2.0 photo 3"><img src="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL4.png" alt="Participants at Tomorrowland 2.0"></button>
+                <button class="gallery-item" type="button" data-image="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL5.png" aria-label="Open Tomorrowland 2.0 photo 4"><img src="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL5.png" alt="Tomorrowland 2.0 event moment"></button>
+                <button class="gallery-item" type="button" data-image="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL6.png" aria-label="Open Tomorrowland 2.0 photo 5"><img src="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL6.png" alt="Tomorrowland 2.0 workshop"></button>
+                <button class="gallery-item" type="button" data-image="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL7.png" aria-label="Open Tomorrowland 2.0 photo 6"><img src="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL7.png" alt="Tomorrowland 2.0 event moment"></button>
+                <button class="gallery-item" type="button" data-image="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL8.png" aria-label="Open Tomorrowland 2.0 photo 7"><img src="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL8.png" alt="Tomorrowland 2.0 event moment"></button>
+                <button class="gallery-item" type="button" data-image="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL9.png" aria-label="Open Tomorrowland 2.0 photo 8"><img src="../../cs_images/event/img/CS 2025 - 2026/tomorrowland2.0/TL9.png" alt="Tomorrowland 2.0 event moment"></button>
+            </div>
+        </section>
+    </main>
+    <dialog class="lightbox" aria-label="Expanded Tomorrowland 2.0 photo">
+        <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
+        <img src="" alt="">
+    </dialog>
+    <footer>
+        <span>IEEE ENSIT Computer Society</span>
+        <a href="../../../../home/home.html">Back to IEEE ENSIT <span aria-hidden="true">↗</span></a>
+    </footer>
     <div class="event-card">
         <div class="event-content">
             <!-- Main event image -->
@@ -549,6 +692,24 @@ This event combined technical innovation with entrepreneurial thinking, reflecti
         }
     });
 </script>
+    <script>
+        const lightbox = document.querySelector('.lightbox');
+        const lightboxImage = lightbox.querySelector('img');
+
+        document.querySelectorAll('.gallery-item').forEach((item) => {
+            item.addEventListener('click', () => {
+                const image = item.querySelector('img');
+                lightboxImage.src = item.dataset.image;
+                lightboxImage.alt = image.alt;
+                lightbox.showModal();
+            });
+        });
+
+        lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
+        lightbox.addEventListener('click', (event) => {
+            if (event.target === lightbox) lightbox.close();
+        });
+    </script>
 </body>
 
 </html>
