@@ -1,0 +1,51 @@
+INNOVA ACADEMY 1.0
+#IEEE_ENSIT_SB #computer-vision #data-analysis #manufacturing #energy #learning #IEEEDay #controlShare
+
+
+Event Purpose & Chapter Impact
+Innova Academy 1.0 was organized as part of the IEEE Day celebration by the IEEE ENSIT Student Branch to promote technical education, innovation and knowledge sharing among students. The event aimed to develop participants’ technical knowledge and practical skills across several technological fields, including Exploratory Data Analysis (EDA), Renewable Energy, Computer Vision, IoT for Smart Manufacturing and Cybersecurity. By combining learning opportunities with the celebration of IEEE Day, the initiative highlighted IEEE’s commitment to advancing technology, supporting student development and fostering a community of future engineers and innovators.
+
+Event Content & Outcomes
+Overview:
+
+Brief description of the event:
+
+Innova Academy 1.0 was a two day technical event organized as part of the IEEE Day celebration. It combined in-person workshops at ENSIT with online sessions via Google Meet, offering participants the opportunity to explore emerging technologies, learn from experienced speakers, and discover their practical applications.
+
+Key Topics Covered:
+
+Exploratory Data Analysis (EDA) using Python
+
+Renewable Energy
+
+Introduction to Computer Vision
+
+IoT for Smart Manufacturing
+
+Cybersecurity
+
+IoT for Quality Control
+Activities Conducted:
+
+Specialized technical workshops
+
+In-person workshops at ENSIT
+
+Online technical sessions via Google Meet
+
+Interactive discussions and knowledge sharing with speakers
+
+Exploration of practical applications in different technological fields
+
+Celebration of IEEE Day through a technical learning initiative
+
+Learning Outcomes:
+
+Participants gained exposure to various technological fields and developed a better understanding of their fundamental concepts and practical applications. The workshops introduced them to tools, methods and emerging technologies relevant to their academic and professional development.
+
+Participant Engagement:
+
+Participants had the opportunity to explore diverse technical topics, interact with speakers and engage with different learning formats. The combination of in-person and online activities encouraged knowledge sharing and provided an opportunity to connect technical learning with the spirit of the IEEE Day celebration.
+
+Conclusion & Evaluation
+Innova Academy 1.0 contributed to the celebration of IEEE Day by combining technical education, innovation and community engagement in a two-day event. Through workshops covering data analysis, renewable energy, computer vision, IoT and cybersecurity, the initiative provided participants with valuable exposure to emerging technologies and their applications. It also reflected the IEEE ENSIT Student Branch’s commitment to empowering students, promoting continuous learning, and celebrating IEEE’s mission of advancing technology for the benefit of society.
