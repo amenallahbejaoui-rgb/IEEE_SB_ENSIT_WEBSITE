@@ -1,0 +1,30 @@
+Introduction to Artificial Intelligence
+#IEEE_IAS_PES_IES_ENSIT_SBJC #IEEE_IAS_PES_ENSIT_SBJC #ENSIT #artificial-intelligence #application #engineering-studentsShare
+Event Overview
+On April 15, the IEEE ENSIT Student Branch Joint Chapter (comprising the Industry Applications Society, Industrial Electronics Society, and Power & Energy Society) successfully hosted a virtual technical workshop titled "Introduction to Artificial Intelligence." Held via Google Meet, the event was designed to demystify artificial intelligence and machine learning for engineering students. The session was led by Mr. Mohamed Yassine Zorgui, an AI enthusiast, startup founder, and active IEEE student leader, who brought a unique peer-to-peer perspective to the highly anticipated session.
+
+Highlights of the Workshop
+Foundational AI/ML Concepts: The speaker broke down complex artificial intelligence and machine learning terminologies into accessible concepts, providing a solid starting ground for beginners.
+
+Bridging Academia and Industry: Leveraging his experience as the Co-Founder and CEO of BLUE DEV, Mr. Zorgui shared real-world perspectives on how AI is currently being deployed in startup environments and modern tech solutions.
+
+Student Leadership & IEEE Engagement: As the founder of the IEEE CIS ISETB Student Branch Chapter, the speaker highlighted the importance of leveraging IEEE resources and computational intelligence societies to advance one's career in tech.
+
+Interactive Q&A Session: The virtual format allowed attendees to engage directly with the speaker, asking specific questions regarding learning roadmaps, essential tools, and the transition from student to tech entrepreneur.
+
+Key Outcomes
+Technical Empowerment: Attendees gained a clear, introductory understanding of AI capabilities, reducing the barrier to entry for students interested in exploring machine learning further.
+
+Outlook
+Following the positive reception of this introductory workshop, the IEEE ENSIT Student Branch Joint Chapter plans to organize a series of follow-up sessions. Future events will focus on intermediate, hands-on machine learning applications (e.g., Python, TensorFlow) and specific use-cases of AI within power systems and industrial electronics. The Joint Chapter will also continue to collaborate with young founders and IEEE student leaders to foster a culture of innovation and peer mentorship.
+
+
+
+
+  Date and Time  Location  Hosts  Registration
+
+Date: 15 Apr 2026
+Time: 08:00 PM WAT to 09:30 PM WAT
+Add_To_Calendar_icon Add Event to Calendar
+iCal Icon iCal
+Google Calendar Icon Google Calendar
