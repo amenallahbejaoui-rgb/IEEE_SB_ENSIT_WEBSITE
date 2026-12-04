@@ -6374,3 +6374,48 @@ body {
 	transform: none;
 	box-shadow: none;
 }
+
+/* Events section: show-more toggle */
+.eventCard.is-hidden {
+	display: none;
+}
+
+.eventsMore {
+	display: flex;
+	justify-content: center;
+	margin-top: 28px;
+}
+
+.eventsMoreBtn {
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+	padding: 12px 22px;
+	border: 1px solid rgba(121, 191, 255, 0.42);
+	border-radius: 999px;
+	background: transparent;
+	color: #b7dcff;
+	font-family: var(--font-body);
+	font-size: 0.84rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.eventsMoreBtn:hover,
+.eventsMoreBtn:focus-visible {
+	transform: translateY(-2px);
+	border-color: #79bfff;
+	background: #1677e8;
+	color: #fff;
+}
+
+.eventsMoreBtn b {
+	font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.eventsMoreBtn {
+		transition: none;
+	}
+}
