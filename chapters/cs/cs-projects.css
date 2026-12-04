@@ -1,0 +1,75 @@
+.csProjects .projectsGrid {
+	align-items: stretch;
+}
+
+.csProjects .projectCard {
+	min-height: 410px;
+}
+
+.csProjects .projectCard > img {
+	height: 195px;
+	object-fit: cover;
+}
+
+.csProjects .projectCard > img.projectLogo {
+	padding: 24px;
+	background: #fff;
+	object-fit: contain;
+}
+
+.csProjects .projectText {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+
+.csProjects .projectCard.is-open .projectText {
+	display: block;
+	overflow: visible;
+}
+
+.csProjects .projectToggle,
+.csProjects .projectPageLink {
+	display: flex;
+	width: 100%;
+	align-items: center;
+	justify-content: space-between;
+	text-align: left;
+	text-decoration: none;
+}
+
+.csProjects .projectToggle {
+	margin-top: auto;
+	padding: 24px 0 0;
+	border: 0;
+	background: transparent;
+	color: var(--orange);
+	font-family: inherit;
+	font-size: .66rem;
+	font-weight: 700;
+	letter-spacing: .12em;
+	text-transform: uppercase;
+	cursor: pointer;
+}
+
+.csProjects .projectPageLink {
+	margin-top: 12px;
+	color: var(--soft);
+	font-size: .66rem;
+	font-weight: 700;
+	letter-spacing: .1em;
+	text-transform: uppercase;
+}
+
+.csProjects .projectToggle:hover,
+.csProjects .projectToggle:focus-visible,
+.csProjects .projectPageLink:hover,
+.csProjects .projectPageLink:focus-visible {
+	color: var(--white);
+}
+
+.csProjects .projectToggle b,
+.csProjects .projectPageLink b {
+	font-size: 1.1rem;
+}
