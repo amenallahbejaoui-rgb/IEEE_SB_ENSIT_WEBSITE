@@ -1,0 +1,82 @@
+Safe Crosswalk Systems : VT-TOTS session 7
+#IEEE_VTS_ENSIT_SBC #VT-TOTS #embedded-systems #intelligent-systems #control #collaboration #IEEE_SIGHT_ENSIT_SBShare
+Session Purpose & Chapter Impact
+As part of the VT-TOTS program, this session was organized in collaboration with IEEE SIGHT ENSIT to introduce participants to Safe Crosswalk Systems and explore how intelligent technologies can improve pedestrian safety. The session combined technical explanations with a practical simulation project, allowing participants to understand how sensors, automated traffic signals, and warning mechanisms can work together to create safer pedestrian crossings.
+
+Session Content & Outcomes
+Brief Description of the Session
+The session focused on the design and operation of intelligent pedestrian crossing systems. Participants explored how pedestrian detection, automated traffic lights, audible alerts, and barrier mechanisms can be integrated into a single system. A practical project was developed and simulated using Wokwi and an Arduino Uno to demonstrate the functioning of a Smart Pedestrian Crosswalk.
+
+Key Topics Covered
+Pedestrian safety and the main risks associated with road crossings.
+
+The role of intelligent systems in improving road safety.
+
+Pedestrian detection using ultrasonic sensors and push buttons.
+
+Automated traffic light control and signal sequencing.
+
+Audible warning systems using buzzers.
+
+Servo motor integration for automated barrier control.
+
+LCD displays for communicating traffic and crossing status.
+
+Activities Conducted
+Introduction to Safe Crosswalk Systems and their applications.
+
+Presentation of the main electronic components used in the project.
+
+Development of a Smart Pedestrian Crosswalk using Arduino Uno.
+
+Implementation of pedestrian detection using an HC-SR04 ultrasonic sensor and a push button.
+
+Programming of an automatic traffic light sequence: green, yellow, and red.
+
+Integration of a servo motor to control the crossing barrier.
+
+Implementation of an audible warning system using a buzzer during the pedestrian crossing phase.
+
+Use of an LCD to display the system's current status.
+
+Simulation and testing of the complete project using the Wokwi platform.
+
+Learning Outcomes
+By the end of the session, participants gained practical knowledge of:
+
+The operating principles of intelligent pedestrian crossing systems.
+
+Integrating ultrasonic sensors and push buttons for pedestrian detection.
+
+Programming automated traffic light sequences using Arduino.
+
+Controlling servo motors and buzzers through embedded systems.
+
+Displaying real-time system information using an LCD.
+
+Applying embedded programming and electronics to practical road safety challenges.
+
+Participant Engagement
+Participants were actively involved in understanding the system architecture, exploring the role of each electronic component, and observing the behavior of the simulated crosswalk. The practical project encouraged hands-on learning and demonstrated how basic embedded systems technologies can be combined to address real-world pedestrian safety challenges.
+
+Conclusion & Overall Evaluation
+As part of the VT-TOTS program and in collaboration with Sight ENSIT, this session successfully combined theoretical knowledge with practical implementation. Through the development and simulation of a Smart Pedestrian Crosswalk, participants gained valuable experience in Arduino programming, sensor integration, and automated control. The project demonstrated how accessible electronic components and intelligent control mechanisms can contribute to safer pedestrian crossings and smarter urban infrastructure.
+
+
+
+
+
+
+
+
+
+
+  Date and Time  Location  Hosts  Registration
+
+Date: 21 Oct 2026
+Time: 02:00 PM WAT to 04:30 PM WAT
+Add_To_Calendar_icon Add Event to Calendar
+iCal Icon iCal
+Google Calendar Icon Google Calendar
+tunis, Tunis
+Tunisia

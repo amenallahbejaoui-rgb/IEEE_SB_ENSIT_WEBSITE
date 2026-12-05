@@ -9,6 +9,11 @@
 	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 	<link rel="stylesheet" href="iasxpes.css" />
 	<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+	<style>
+		.eventCard.is-hidden { display: none; }
+		.eventsMoreWrap { display: flex; justify-content: center; margin-top: 44px; }
+		.eventsMoreButton { font-family: "DM Sans", sans-serif; cursor: pointer; }
+	</style>
 </head>
 <body>
 	<main class="iasPage">
@@ -133,26 +138,29 @@
 					<img src="events/Introduction_ai/a46cf003-daca-4850-af86-c811baf75b70.png" alt="Introduction to artificial intelligence workshop" />
 					<div class="eventCardBody"><span>IASxPES event</span><h3>Introduction to AI</h3><p>Une introduction à l'intelligence artificielle et au machine learning.</p><strong>Read more <b>→</b></strong></div>
 				</a>
-				<a class="eventCard" data-aos="fade-up" data-aos-delay="600" href="events/Research_Paper/Research_Paper.html">
+				<a class="eventCard is-hidden" data-aos="fade-up" data-aos-delay="600" href="events/Research_Paper/Research_Paper.html">
 					<img src="events/Research_Paper/8356ed3d-22a6-447e-bdca-e933e7033d1e.png" alt="Research paper writing workshop" />
 					<div class="eventCardBody"><span>IASxPES event</span><h3>Research Paper</h3><p>Guide sur la rédaction et la structure d'un article de recherche.</p><strong>Read more <b>→</b></strong></div>
 				</a>
-				<a class="eventCard" data-aos="fade-up" data-aos-delay="700" href="event_iasxpes/Arduino/arduino.html">
+				<a class="eventCard is-hidden" data-aos="fade-up" data-aos-delay="700" href="event_iasxpes/Arduino/arduino.html">
 					<img src="event_iasxpes/Arduino/667946130_122183015258736346_3620667040461081997_n.jpg" alt="Arduino and robotics workshop" />
 					<div class="eventCardBody"><span>IASxPES event</span><h3>Arduino &amp; Robotics</h3><p>Découvrir les systèmes embarqués et construire des solutions intelligentes.</p><strong>Read more <b>→</b></strong></div>
 				</a>
-				<a class="eventCard" data-aos="fade-up" data-aos-delay="800" href="event_iasxpes/AI_and_Ml_in_energy/AI_and_Ml_in_energy.html">
+				<a class="eventCard is-hidden" data-aos="fade-up" data-aos-delay="800" href="event_iasxpes/AI_and_Ml_in_energy/AI_and_Ml_in_energy.html">
 					<img src="event_iasxpes/AI_and_Ml_in_energy/1.jpg" alt="AI and machine learning in energy event" />
 					<div class="eventCardBody"><span>IASxPES event</span><h3>AI in Energy</h3><p>Explorer le rôle de l'intelligence artificielle dans les systèmes énergétiques.</p><strong>Read more <b>→</b></strong></div>
 				</a>
-				<a class="eventCard" data-aos="fade-up" data-aos-delay="900" href="event_iasxpes/pes day/pesday.html">
+				<a class="eventCard is-hidden" data-aos="fade-up" data-aos-delay="900" href="event_iasxpes/pes day/pesday.html">
 					<img src="event_iasxpes/pes day/1.jpg" alt="PES Day event" />
 					<div class="eventCardBody"><span>IASxPES event</span><h3>PES Day</h3><p>Échanger autour de l'avenir de l'énergie électrique et des smart grids.</p><strong>Read more <b>→</b></strong></div>
 				</a>
-				<a class="eventCard" data-aos="fade-up" data-aos-delay="1000" href="event_iasxpes/Green_Sustainable/Green Sustainabl.html">
+				<a class="eventCard is-hidden" data-aos="fade-up" data-aos-delay="1000" href="event_iasxpes/Green_Sustainable/Green Sustainabl.html">
 					<img src="event_iasxpes/Green_Sustainable/img/645724720_122178556616736346_6993115672833770484_n.jpg" alt="Green and Sustainable event" />
 					<div class="eventCardBody"><span>IASxPES event</span><h3>Green &amp; Sustainable</h3><p>Imaginer une industrie plus responsable et des technologies plus durables.</p><strong>Read more <b>→</b></strong></div>
 				</a>
+			</div>
+			<div class="eventsMoreWrap">
+				<button type="button" class="button eventsMoreButton" id="eventsMoreBtn" aria-expanded="false">See more <span aria-hidden="true">↓</span></button>
 			</div>
 		</section>
 
@@ -174,5 +182,23 @@
 	</main>
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script>AOS.init({ duration: 800, easing: "ease-out-cubic", once: true, offset: 80 });</script>
+<script>
+	(function () {
+		var btn = document.getElementById("eventsMoreBtn");
+		var grid = document.querySelector(".eventsGrid");
+		if (!btn || !grid) return;
+		var cards = Array.prototype.slice.call(grid.querySelectorAll(".eventCard"), 6);
+		btn.addEventListener("click", function () {
+			var expanded = btn.getAttribute("aria-expanded") === "true";
+			cards.forEach(function (card) { card.classList.toggle("is-hidden", expanded); });
+			btn.setAttribute("aria-expanded", String(!expanded));
+			btn.innerHTML = expanded ? 'See more <span aria-hidden="true">↓</span>' : 'See less <span aria-hidden="true">↑</span>';
+			if (expanded) {
+				document.getElementById("events").scrollIntoView({ behavior: "smooth", block: "start" });
+			}
+			if (window.AOS) { window.AOS.refreshHard(); }
+		});
+	})();
+</script>
 </body>
 </html>
